@@ -5,3 +5,5 @@
 ## Lista de Tareas 2
 
 ### Lista de Tareas 3
+
+![img](https://github.com/jiagreda/fp-electronica-182/raw/master/Lighthouse.jpg)
