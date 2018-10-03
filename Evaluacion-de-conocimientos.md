@@ -1,4 +1,4 @@
-E usado los programas de PSeInt y Code BLocks para programacion en C++
+E usado los programas PSeInt y Code BLocks para programacion en C++
 
 * include 
 * using namespace std
